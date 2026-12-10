@@ -1,0 +1,15 @@
+# 编辑器 / 系统
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# 打包导出物
+*.zip
+*.7z
+
+# Python / 临时文件
+__pycache__/
+*.pyc
+_temp*
